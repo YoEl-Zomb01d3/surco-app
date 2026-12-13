@@ -33,12 +33,13 @@ jobs:
       - name: Build (ASan + UBSan)
         run: |
           cmake -S . -B build -G Ninja -DCMAKE_BUILD_TYPE=Debug \
-            -DCMAKE_C_FLAGS="-fsanitize=address,undefined -fno-omit-frame-pointer -fno-sanitize-recover=undefined"
+            -DCMAKE_C_FLAGS="-fsanitize=address,undefined -fno-omit-frame-pointer"
           cmake --build build
       - name: Self-test and screenshots
         env:
           ASAN_OPTIONS: detect_leaks=0   # the GL driver keeps allocations until exit
-          UBSAN_OPTIONS: print_stacktrace=1
+          # every report fails the job, except the third-party ones listed in the suppressions file
+          UBSAN_OPTIONS: print_stacktrace=1:halt_on_error=1:suppressions=${{ github.workspace }}/tools/ubsan.supp
         run: |
           export SURCO_HOME="$RUNNER_TEMP/surco"
           python3 tools/make_demo.py "$RUNNER_TEMP/demo" --many

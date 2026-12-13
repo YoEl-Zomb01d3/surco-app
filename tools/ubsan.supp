@@ -1,0 +1,4 @@
+# Undefined-behavior reports silenced in third-party code only (used by the CI sanitizer job).
+# stb_image_write's JPEG bit writer left-shifts a signed int past its range; every
+# compiler Surco targets produces the intended bits.
+shift-base:stb_image_write.h
