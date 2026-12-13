@@ -155,6 +155,24 @@ def synth_expr(song):
     return "%s+%s+%s+%s" % (lead, pad, kick, hat)
 
 
+def render_cover(spec, path):
+    """Renders a lavfi source to a JPEG. Older or newer ffmpeg builds reject some
+    `gradients` options (type, speed): drop them one by one, then fall back to a
+    plain color taken from the spec."""
+    import re
+    attempts = [spec]
+    for opt in ("speed", "type"):
+        attempts.append(re.sub(r":%s=[^:]*" % opt, "", attempts[-1]))
+    m = re.search(r"c0=0x([0-9a-fA-F]{6})", spec)
+    attempts.append("color=c=0x%s:s=900x900" % (m.group(1) if m else "808080"))
+    for src in attempts:
+        r = subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-f", "lavfi", "-i", src,
+                            "-frames:v", "1", "-q:v", "3", path], capture_output=True)
+        if r.returncode == 0:
+            return
+    raise RuntimeError("ffmpeg could not render a cover: " + spec)
+
+
 def main():
     args = [a for a in sys.argv[1:] if not a.startswith("--")]
     out = args[0] if args else "demo"
@@ -170,8 +188,7 @@ def main():
         cover = None
         if song["cover"]:
             cj = os.path.join(tmp, "cover.jpg")
-            subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-f", "lavfi", "-i", song["cover"],
-                            "-frames:v", "1", "-q:v", "3", cj], check=True)
+            render_cover(song["cover"], cj)
             cover = open(cj, "rb").read()
         data = build_tag(song, cover) + open(raw, "rb").read()
         name = "%s - %s.mp3" % (song["artist"], song["title"].replace("/", "-"))

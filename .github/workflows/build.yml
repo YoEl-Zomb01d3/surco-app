@@ -82,7 +82,7 @@ jobs:
       - uses: actions/checkout@v4
       - name: Dependencies
         run: |
-          dnf install -y cmake ninja-build gcc rpm-build mesa-libGL-devel wayland-devel libxkbcommon-devel \
+          dnf install -y cmake ninja-build gcc gcc-c++ rpm-build mesa-libGL-devel wayland-devel libxkbcommon-devel \
             wayland-protocols-devel libX11-devel libXrandr-devel libXinerama-devel libXcursor-devel libXi-devel
       - name: Build and package
         run: |
