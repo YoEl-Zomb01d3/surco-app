@@ -1,0 +1,219 @@
+# Surco · Deutsch
+# Texto original en español <TAB> traducción. Las líneas con # se ignoran.
+Agregada a favoritas	Zu Favoriten hinzugefügt
+Quitada de favoritas	Aus Favoriten entfernt
+Canción eliminada	Titel gelöscht
+Ya hay un diálogo abierto	Es ist schon ein Dialog offen
+Paquete .surco importado: listo para escuchar	.surco-Paket importiert: bereit zum Hören
+Importada. Dale tu estilo en el Estudio	Importiert. Gestalte ihn im Studio
+%d canciones importadas	%d Titel importiert
+Paquete .surco exportado	.surco-Paket exportiert
+MP3 exportado con portada y letras	MP3 mit Cover und Songtext exportiert
+Para cambiar la portada, abre la canción en el Estudio	Um das Cover zu ändern, öffne den Titel im Studio
+Elige una canción para exportar	Wähle einen Titel zum Exportieren
+Aleatorio activado	Zufallswiedergabe an
+Aleatorio desactivado	Zufallswiedergabe aus
+Repetir: no	Wiederholen: aus
+Repetir: todo	Wiederholen: alle
+Repetir: esta canción	Wiederholen: diesen Titel
+Sin traducción	Keine Übersetzung
+%d min	%d Min.
+%d h %d min	%d Std. %d Min.
+Importar música	Musik importieren
+Sencillo	Single
+%d canciones	%d Titel
+%s · Sencillo	%s · Single
+Nada coincide. Prueba con artista o álbum.	Keine Treffer. Versuch es mit Künstler oder Album.
+Buscar canciones, artistas…	Titel, Künstler suchen…
+Importar	Importieren
+Ajustes	Einstellungen
+Animaciones	Animationen
+Completas	Voll
+Simples	Einfach
+Discos que giran, carrusel 3D y transiciones.	Drehende Platten, 3D-Karussell und Übergänge.
+Portadas quietas y cambios directos. Más liviano.	Stehende Cover und direkte Wechsel. Leichter.
+Tema	Design
+Oscuro	Dunkel
+Claro	Hell
+Idioma	Sprache
+Automático	Automatisch
+Abrir carpeta	Ordner öffnen
+Atajos  ·  F1	Tastenkürzel  ·  F1
+Atajos de teclado	Tastenkürzel
+Importando %d de %d	Importiere %d von %d
+Artista desconocido	Unbekannter Künstler
+No se pudo leer la imagen	Bild konnte nicht gelesen werden
+Formato no soportado: usa JPG o PNG	Format nicht unterstützt: nutze JPG oder PNG
+No se pudo guardar la portada	Cover konnte nicht gespeichert werden
+No se pudo leer el archivo	Datei konnte nicht gelesen werden
+No parece un MP3 válido	Das scheint kein gültiges MP3 zu sein
+No se pudo copiar el audio (¿disco lleno?)	Audio konnte nicht kopiert werden (Datenträger voll?)
+No se pudo decodificar el audio	Audio konnte nicht dekodiert werden
+Paquete .surco inválido	Ungültiges .surco-Paket
+No se pudo instalar el paquete	Paket konnte nicht installiert werden
+El paquete no trae metadatos válidos	Das Paket hat keine gültigen Metadaten
+Solo se aceptan archivos .mp3 y .surco	Nur .mp3- und .surco-Dateien werden akzeptiert
+Falta el audio de la canción	Das Audio des Titels fehlt
+No se pudo escribir el MP3	MP3 konnte nicht geschrieben werden
+No se pudo crear el archivo	Datei konnte nicht erstellt werden
+Error al escribir el paquete	Fehler beim Schreiben des Pakets
+No es un paquete .surco	Kein .surco-Paket
+Paquete de una versión más nueva de Surco	Paket aus einer neueren Surco-Version
+Paquete dañado	Beschädigtes Paket
+Archivo no permitido en el paquete: %s	Datei im Paket nicht erlaubt: %s
+Paquete dañado o incompleto	Paket beschädigt oder unvollständig
+El paquete no trae audio	Das Paket enthält kein Audio
+No se pudo guardar el contenido del paquete	Paketinhalt konnte nicht gespeichert werden
+Biblioteca	Bibliothek
+Álbum	Album
+Pausar	Pause
+Reproducir	Abspielen
+Aleatorio	Zufall
+Sin artistas todavía	Noch keine Künstler
+Importa música y aquí aparecerán sus artistas.	Importiere Musik, dann erscheinen hier die Künstler.
+Artistas	Künstler
+Artista	Künstler
+Reproducir todo	Alle abspielen
+Álbumes	Alben
+Canciones	Titel
+Buenas noches	Guten Abend
+Buenos días	Guten Morgen
+Buenas tardes	Guten Tag
+Sonando ahora	Läuft gerade
+Recién agregada	Neu hinzugefügt
+Personalizar	Anpassen
+Tu música, a tu manera	Deine Musik, dein Stil
+Importa tus MP3 (o un paquete .surco) y dale a cada canción su portada, su disco, su letra y sus traducciones.	Importiere deine MP3s (oder ein .surco-Paket) und gib jedem Titel sein Cover, seine Platte, seinen Text und seine Übersetzungen.
+Agregadas hace poco	Kürzlich hinzugefügt
+Ver todo	Alle ansehen
+Escuchadas hace poco	Kürzlich gehört
+Ver álbum	Album ansehen
+Aún no hay álbumes completos	Noch keine vollständigen Alben
+Cuando tengas dos o más canciones del mismo álbum, aparecen aquí como discos. Las canciones sueltas están en Canciones.	Sobald du zwei oder mehr Titel desselben Albums hast, erscheinen sie hier als Platten. Einzelne Titel findest du unter Titel.
+Cuando tengas dos o más canciones del mismo álbum, aparecen aquí. Las canciones sueltas están en Canciones.	Sobald du zwei oder mehr Titel desselben Albums hast, erscheinen sie hier. Einzelne Titel findest du unter Titel.
+Sin favoritas todavía	Noch keine Favoriten
+Sin canciones	Keine Titel
+Toca el corazón de una canción (o la tecla F mientras suena) y aparecerá aquí.	Tippe auf das Herz eines Titels (oder drücke F, während er läuft), dann erscheint er hier.
+Importa MP3 o paquetes .surco para empezar.	Importiere MP3s oder .surco-Pakete, um loszulegen.
+Título	Titel
+Tu biblioteca está vacía	Deine Bibliothek ist leer
+Arrastra MP3 o paquetes .surco a la ventana, o usa Importar.	Zieh MP3s oder .surco-Pakete ins Fenster oder nutze Importieren.
+Favoritas	Favoriten
+Original	Original
+Sin letra todavía	Noch kein Songtext
+Pégala en el Estudio, sincronízala con la barra espaciadora y agrega traducciones en otros idiomas.	Füg ihn im Studio ein, synchronisiere ihn mit der Leertaste und füge Übersetzungen in anderen Sprachen hinzu.
+Agregar letra	Songtext hinzufügen
+Letra sin sincronizar	Songtext nicht synchronisiert
+Reproduciendo	Läuft gerade
+Exportar paquete .surco	.surco-Paket exportieren
+Exportar MP3	MP3 exportieren
+Disco	Platte
+Letra	Songtext
+Portada actualizada	Cover aktualisiert
+No se pudo leer la letra	Songtext konnte nicht gelesen werden
+Letra sincronizada importada (.lrc)	Synchronisierter Songtext importiert (.lrc)
+Letra importada	Songtext importiert
+Primero escribe o pega la letra original	Schreib oder füg zuerst den Originaltext ein
+Guardado	Gespeichert
+¡Letra sincronizada!	Songtext synchronisiert!
+Sincronización guardada hasta donde llegaste	Synchronisierung bis zu deiner Stelle gespeichert
+Letra sincronizada	Songtext synchronisiert
+Sincronizando	Synchronisiere
+Toca Espacio justo cuando empieza cada línea. ↑ o Retroceso deshace. Esc termina.	Drück die Leertaste genau, wenn jede Zeile beginnt. ↑ oder Rücktaste macht rückgängig. Esc beendet.
+(pausa)	(Pause)
+Marcar línea	Zeile markieren
+Terminar	Fertig
+Portada	Cover
+Cambiar portada	Cover ändern
+Ahora tiene una portada generada. Usa JPG o PNG cuadrada de 1400 × 1400 px o más (mínimo 600).	Er hat jetzt ein generiertes Cover. Nutze ein quadratisches JPG oder PNG mit 1400 × 1400 px oder mehr (mindestens 600).
+Acabado	Oberfläche
+Brillo	Glanz
+Mate	Matt
+Transparente	Transparent
+Mármol	Marmor
+Color del vinilo	Vinylfarbe
+Color de acento	Akzentfarbe
+Tomarlo de la portada	Vom Cover übernehmen
+El acento colorea la barra de progreso y la traducción activa mientras suena.	Der Akzent färbt den Fortschrittsbalken und die aktive Übersetzung während der Wiedergabe.
+Nombre de la canción	Name des Titels
+Vacío si es un sencillo	Leer, wenn es eine Single ist
+Género	Genre
+Pop, Rock…	Pop, Rock…
+Año	Jahr
+Pista	Nummer
+Idioma original de la canción	Originalsprache des Titels
+%s · original	%s · Original
+Pega aquí la letra original (%s), una línea por verso. Si pegas un .lrc con tiempos, se sincroniza sola.	Füg hier den Originaltext ein (%s), eine Zeile pro Vers. Wenn du eine .lrc mit Zeiten einfügst, synchronisiert sie sich selbst.
+Traducción al %s: una línea por cada línea del original, para que cada verso quede debajo del suyo.	Übersetzung ins %s: eine Zeile pro Zeile des Originals, damit jeder Vers unter seinem steht.
+Detecté tiempos LRC: letra sincronizada	LRC-Zeiten erkannt: Songtext synchronisiert
+%d líneas · %d con tiempo	%d Zeilen · %d mit Zeit
+%d de %d líneas	%d von %d Zeilen
+Sincronizar	Synchronisieren
+Copiar	Kopieren
+Copiar para traducir	Zum Übersetzen kopieren
+Copiada. Tradúcela y pégala en otro idioma	Kopiert. Übersetze ihn und füg ihn in einer anderen Sprache ein
+Quitar	Entfernen
+Portada, datos y letras dentro del archivo. Funciona en cualquier reproductor; si lo vuelves a abrir en Surco, recupera también el disco y la sincronización.	Cover, Daten und Songtext in der Datei. Funktioniert in jedem Player; in Surco wieder geöffnet, kommen auch Platte und Synchronisierung zurück.
+Todo junto para publicar en tu web: audio, portada, disco, colores, letras y traducciones. Quien lo importa en Surco lo ve exactamente así.	Alles zusammen für deine Website: Audio, Cover, Platte, Farben, Songtexte und Übersetzungen. Wer es in Surco importiert, sieht es genau so.
+Paquete .surco	.surco-Paket
+Exportar .surco	.surco exportieren
+Eliminar de la biblioteca	Aus der Bibliothek löschen
+¿Eliminarla? No se puede deshacer.	Löschen? Das lässt sich nicht rückgängig machen.
+Sí, eliminar	Ja, löschen
+Cancelar	Abbrechen
+Vinilo	Vinyl
+Picture disc	Picture Disc
+Nada que editar aún	Noch nichts zu bearbeiten
+Importa un MP3 y aquí le das portada, disco, letra y traducciones.	Importiere ein MP3 und gib ihm hier Cover, Platte, Songtext und Übersetzungen.
+Estudio	Studio
+Guardando…	Speichere…
+Diseño	Gestaltung
+Datos	Daten
+Exportar	Export
+%d canción	%d Titel
+%d artista	%d Künstler
+%d artistas	%d Künstler
+%d álbum	%d Album
+%d álbumes	%d Alben
+Inicio	Start
+Recientes	Neueste
+A – Z	A – Z
+Más escuchadas	Meistgehört
+Negro	Schwarz
+Grafito	Graphit
+Hueso	Knochen
+Vino	Wein
+Noche	Nacht
+Botella	Flasche
+Ámbar	Bernstein
+Humo	Rauch
+Espacio	Leertaste
+Reproducir / pausar	Abspielen / Pause
+Retroceder / adelantar 5 s	5 s zurück / vor
+Canción anterior / siguiente	Vorheriger / nächster Titel
+Volumen	Lautstärke
+Abrir o cerrar Reproduciendo	„Läuft gerade“ öffnen oder schließen
+Cambiar traducción	Übersetzung wechseln
+Favorita	Favorit
+Aleatorio  ·  Repetir	Zufall  ·  Wiederholen
+Silenciar	Stumm
+Inicio, Biblioteca, Artistas, Estudio	Start, Bibliothek, Künstler, Studio
+Buscar	Suchen
+Importar MP3 o .surco	MP3 oder .surco importieren
+Exportar MP3 (Shift: .surco)	MP3 exportieren (Umschalt: .surco)
+Guardar en el Estudio	Im Studio speichern
+Tema claro / oscuro	Helles / dunkles Design
+Pantalla completa	Vollbild
+Cerrar / volver	Schließen / zurück
+JPG o PNG cuadrada, 1400 × 1400 px o más (mínimo 600). Si no es cuadrada se recorta al centro. También puedes arrastrarla.	Quadratisches JPG oder PNG, 1400 × 1400 px oder mehr (mindestens 600). Nicht quadratische Bilder werden mittig zugeschnitten. Du kannst es auch hierher ziehen.
+Pasa el mouse por un disco	Fahre mit der Maus über eine Platte
+Carrusel	Karussell
+Cuadrícula	Raster
+Siguiente	Weiter
+Anterior	Zurück
+Repetir	Wiederholen
+Agregar a favoritas	Zu Favoriten hinzufügen
+Quitar de favoritas	Aus Favoriten entfernen
+Cerrar	Schließen
+Minimizar	Minimieren
+Duración	Dauer

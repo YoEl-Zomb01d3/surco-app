@@ -1,0 +1,219 @@
+# Surco · 中文
+# Texto original en español <TAB> traducción. Las líneas con # se ignoran.
+Agregada a favoritas	已加入收藏
+Quitada de favoritas	已从收藏中移除
+Canción eliminada	歌曲已删除
+Ya hay un diálogo abierto	已经有一个对话框打开
+Paquete .surco importado: listo para escuchar	.surco 包已导入：可以播放了
+Importada. Dale tu estilo en el Estudio	已导入。在工作室里给它你的风格
+%d canciones importadas	已导入 %d 首歌曲
+Paquete .surco exportado	.surco 包已导出
+MP3 exportado con portada y letras	已导出带封面和歌词的 MP3
+Para cambiar la portada, abre la canción en el Estudio	要更换封面，请在工作室中打开这首歌
+Elige una canción para exportar	选择一首要导出的歌曲
+Aleatorio activado	随机播放已开启
+Aleatorio desactivado	随机播放已关闭
+Repetir: no	重复：关
+Repetir: todo	重复：全部
+Repetir: esta canción	重复：单曲
+Sin traducción	无翻译
+%d min	%d 分钟
+%d h %d min	%d 小时 %d 分钟
+Importar música	导入音乐
+Sencillo	单曲
+%d canciones	%d 首歌曲
+%s · Sencillo	%s · 单曲
+Nada coincide. Prueba con artista o álbum.	没有结果。试试艺人或专辑。
+Buscar canciones, artistas…	搜索歌曲、艺人…
+Importar	导入
+Ajustes	设置
+Animaciones	动画
+Completas	完整
+Simples	简洁
+Discos que giran, carrusel 3D y transiciones.	旋转的唱片、3D 轮播和过渡效果。
+Portadas quietas y cambios directos. Más liviano.	静止的封面和直接切换。更轻快。
+Tema	主题
+Oscuro	深色
+Claro	浅色
+Idioma	语言
+Automático	自动
+Abrir carpeta	打开文件夹
+Atajos  ·  F1	快捷键  ·  F1
+Atajos de teclado	键盘快捷键
+Importando %d de %d	正在导入 %d / %d
+Artista desconocido	未知艺人
+No se pudo leer la imagen	无法读取图片
+Formato no soportado: usa JPG o PNG	不支持的格式：请使用 JPG 或 PNG
+No se pudo guardar la portada	无法保存封面
+No se pudo leer el archivo	无法读取文件
+No parece un MP3 válido	这似乎不是有效的 MP3
+No se pudo copiar el audio (¿disco lleno?)	无法复制音频（磁盘已满？）
+No se pudo decodificar el audio	无法解码音频
+Paquete .surco inválido	无效的 .surco 包
+No se pudo instalar el paquete	无法安装该包
+El paquete no trae metadatos válidos	该包没有有效的元数据
+Solo se aceptan archivos .mp3 y .surco	只接受 .mp3 和 .surco 文件
+Falta el audio de la canción	缺少歌曲的音频
+No se pudo escribir el MP3	无法写入 MP3
+No se pudo crear el archivo	无法创建文件
+Error al escribir el paquete	写入包时出错
+No es un paquete .surco	不是 .surco 包
+Paquete de una versión más nueva de Surco	来自更新版本 Surco 的包
+Paquete dañado	包已损坏
+Archivo no permitido en el paquete: %s	包中不允许的文件：%s
+Paquete dañado o incompleto	包已损坏或不完整
+El paquete no trae audio	该包没有音频
+No se pudo guardar el contenido del paquete	无法保存包的内容
+Biblioteca	音乐库
+Álbum	专辑
+Pausar	暂停
+Reproducir	播放
+Aleatorio	随机
+Sin artistas todavía	还没有艺人
+Importa música y aquí aparecerán sus artistas.	导入音乐后，艺人会显示在这里。
+Artistas	艺人
+Artista	艺人
+Reproducir todo	全部播放
+Álbumes	专辑
+Canciones	歌曲
+Buenas noches	晚上好
+Buenos días	早上好
+Buenas tardes	下午好
+Sonando ahora	正在播放
+Recién agregada	最新添加
+Personalizar	自定义
+Tu música, a tu manera	你的音乐，你的方式
+Importa tus MP3 (o un paquete .surco) y dale a cada canción su portada, su disco, su letra y sus traducciones.	导入你的 MP3（或 .surco 包），为每首歌设置封面、唱片、歌词和翻译。
+Agregadas hace poco	最近添加
+Ver todo	查看全部
+Escuchadas hace poco	最近播放
+Ver álbum	查看专辑
+Aún no hay álbumes completos	还没有完整的专辑
+Cuando tengas dos o más canciones del mismo álbum, aparecen aquí como discos. Las canciones sueltas están en Canciones.	当你有同一张专辑的两首或更多歌曲时，它们会以唱片的形式出现在这里。单曲在“歌曲”中。
+Cuando tengas dos o más canciones del mismo álbum, aparecen aquí. Las canciones sueltas están en Canciones.	当你有同一张专辑的两首或更多歌曲时，它们会出现在这里。单曲在“歌曲”中。
+Sin favoritas todavía	还没有收藏
+Sin canciones	没有歌曲
+Toca el corazón de una canción (o la tecla F mientras suena) y aparecerá aquí.	点一首歌的爱心（或播放时按 F），它就会出现在这里。
+Importa MP3 o paquetes .surco para empezar.	导入 MP3 或 .surco 包即可开始。
+Título	标题
+Tu biblioteca está vacía	你的音乐库是空的
+Arrastra MP3 o paquetes .surco a la ventana, o usa Importar.	把 MP3 或 .surco 包拖到窗口中，或使用“导入”。
+Favoritas	收藏
+Original	原文
+Sin letra todavía	还没有歌词
+Pégala en el Estudio, sincronízala con la barra espaciadora y agrega traducciones en otros idiomas.	在工作室中粘贴歌词，用空格键同步，并添加其他语言的翻译。
+Agregar letra	添加歌词
+Letra sin sincronizar	歌词未同步
+Reproduciendo	正在播放
+Exportar paquete .surco	导出 .surco 包
+Exportar MP3	导出 MP3
+Disco	唱片
+Letra	歌词
+Portada actualizada	封面已更新
+No se pudo leer la letra	无法读取歌词
+Letra sincronizada importada (.lrc)	已导入同步歌词（.lrc）
+Letra importada	歌词已导入
+Primero escribe o pega la letra original	请先输入或粘贴原文歌词
+Guardado	已保存
+¡Letra sincronizada!	歌词已同步！
+Sincronización guardada hasta donde llegaste	同步已保存到你停下的位置
+Letra sincronizada	歌词已同步
+Sincronizando	正在同步
+Toca Espacio justo cuando empieza cada línea. ↑ o Retroceso deshace. Esc termina.	在每一行开始时按空格键。↑ 或退格键撤销。Esc 结束。
+(pausa)	（间奏）
+Marcar línea	标记此行
+Terminar	完成
+Portada	封面
+Cambiar portada	更换封面
+Ahora tiene una portada generada. Usa JPG o PNG cuadrada de 1400 × 1400 px o más (mínimo 600).	现在使用的是生成的封面。请使用 1400 × 1400 像素或更大（至少 600）的正方形 JPG 或 PNG。
+Acabado	表面
+Brillo	亮面
+Mate	哑光
+Transparente	透明
+Mármol	大理石
+Color del vinilo	黑胶颜色
+Color de acento	强调色
+Tomarlo de la portada	从封面获取
+El acento colorea la barra de progreso y la traducción activa mientras suena.	播放时，强调色会用于进度条和当前翻译。
+Nombre de la canción	歌曲名称
+Vacío si es un sencillo	单曲请留空
+Género	流派
+Pop, Rock…	流行、摇滚…
+Año	年份
+Pista	音轨
+Idioma original de la canción	歌曲原始语言
+%s · original	%s · 原文
+Pega aquí la letra original (%s), una línea por verso. Si pegas un .lrc con tiempos, se sincroniza sola.	在此粘贴原文歌词（%s），每行一句。如果粘贴带时间的 .lrc，会自动同步。
+Traducción al %s: una línea por cada línea del original, para que cada verso quede debajo del suyo.	%s 翻译：原文每一行对应一行，让每句翻译都在原句下方。
+Detecté tiempos LRC: letra sincronizada	检测到 LRC 时间：歌词已同步
+%d líneas · %d con tiempo	%d 行 · %d 行有时间
+%d de %d líneas	%d / %d 行
+Sincronizar	同步
+Copiar	复制
+Copiar para traducir	复制以便翻译
+Copiada. Tradúcela y pégala en otro idioma	已复制。翻译后粘贴到另一种语言中
+Quitar	移除
+Portada, datos y letras dentro del archivo. Funciona en cualquier reproductor; si lo vuelves a abrir en Surco, recupera también el disco y la sincronización.	封面、信息和歌词都在文件里。任何播放器都能用；在 Surco 中重新打开时，还会恢复唱片和同步。
+Todo junto para publicar en tu web: audio, portada, disco, colores, letras y traducciones. Quien lo importa en Surco lo ve exactamente así.	全部打包，发布到你的网站：音频、封面、唱片、颜色、歌词和翻译。在 Surco 中导入的人会看到完全一样的效果。
+Paquete .surco	.surco 包
+Exportar .surco	导出 .surco
+Eliminar de la biblioteca	从音乐库中删除
+¿Eliminarla? No se puede deshacer.	要删除吗？此操作无法撤销。
+Sí, eliminar	是，删除
+Cancelar	取消
+Vinilo	黑胶
+Picture disc	画胶唱片
+Nada que editar aún	还没有可编辑的内容
+Importa un MP3 y aquí le das portada, disco, letra y traducciones.	导入一首 MP3，然后在这里设置封面、唱片、歌词和翻译。
+Estudio	工作室
+Guardando…	正在保存…
+Diseño	设计
+Datos	信息
+Exportar	导出
+%d canción	%d 首歌曲
+%d artista	%d 位艺人
+%d artistas	%d 位艺人
+%d álbum	%d 张专辑
+%d álbumes	%d 张专辑
+Inicio	首页
+Recientes	最近
+A – Z	A – Z
+Más escuchadas	最常播放
+Negro	黑色
+Grafito	石墨
+Hueso	骨白
+Vino	酒红
+Noche	夜蓝
+Botella	瓶绿
+Ámbar	琥珀
+Humo	烟灰
+Espacio	空格
+Reproducir / pausar	播放 / 暂停
+Retroceder / adelantar 5 s	后退 / 前进 5 秒
+Canción anterior / siguiente	上一首 / 下一首
+Volumen	音量
+Abrir o cerrar Reproduciendo	打开或关闭“正在播放”
+Cambiar traducción	切换翻译
+Favorita	收藏
+Aleatorio  ·  Repetir	随机  ·  重复
+Silenciar	静音
+Inicio, Biblioteca, Artistas, Estudio	首页、音乐库、艺人、工作室
+Buscar	搜索
+Importar MP3 o .surco	导入 MP3 或 .surco
+Exportar MP3 (Shift: .surco)	导出 MP3（Shift：.surco）
+Guardar en el Estudio	在工作室中保存
+Tema claro / oscuro	浅色 / 深色主题
+Pantalla completa	全屏
+Cerrar / volver	关闭 / 返回
+JPG o PNG cuadrada, 1400 × 1400 px o más (mínimo 600). Si no es cuadrada se recorta al centro. También puedes arrastrarla.	正方形 JPG 或 PNG，1400 × 1400 像素或更大（至少 600）。不是正方形会从中间裁剪。也可以直接拖进来。
+Pasa el mouse por un disco	将鼠标悬停在唱片上
+Carrusel	轮播
+Cuadrícula	网格
+Siguiente	下一首
+Anterior	上一首
+Repetir	重复
+Agregar a favoritas	添加到收藏
+Quitar de favoritas	从收藏中移除
+Cerrar	关闭
+Minimizar	最小化
+Duración	时长

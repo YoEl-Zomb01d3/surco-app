@@ -1,0 +1,12 @@
+[Desktop Entry]
+Type=Application
+Name=Surco
+GenericName=Reproductor de música
+Comment=Tu música local con portadas, vinilos, letras y traducciones
+Exec=surco %F
+Icon=surco
+Terminal=false
+Categories=AudioVideo;Audio;Player;
+MimeType=audio/mpeg;application/x-surco;
+Keywords=music;mp3;lyrics;vinyl;musica;letras;
+StartupWMClass=surco

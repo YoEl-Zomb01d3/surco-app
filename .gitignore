@@ -1,0 +1,11 @@
+# builds
+/build/
+/build-*/
+/dist/
+# local tools and old prototypes
+/tools/bin/
+/old/
+# user data and test files
+*.mp3
+*.surco
+.env
