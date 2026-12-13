@@ -230,7 +230,7 @@ static void shots_at(int w, int h, const char *prefix) {
     if (lt) {
         player_play_track(lt);
         PL.muted = true;
-        SetMusicVolume(PL.music, 0);
+        if (PL.loaded) SetMusicVolume(PL.music, 0);
         player_seek(lt->duration * 0.35f);
         app_go(VIEW_HOME);
         render(40);
@@ -334,7 +334,7 @@ static int run_bench(void) {
     Track *lt = track_with_lyrics();
     if (lt) {
         player_play_track(lt);
-        SetMusicVolume(PL.music, 0);
+        if (PL.loaded) SetMusicVolume(PL.music, 0);
         app_open_nowplaying(true); render(80); bench_view("Reproduciendo (girando)", F);
         app_open_nowplaying(false); render(30);
         app_open_studio(lt); render(40); bench_view("Estudio", F);

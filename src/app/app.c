@@ -386,6 +386,11 @@ void app_update(void) {
     poll_imports();
     handle_drops();
     player_update();
+    static const Track *warned;
+    if (PL.cur && PL.cur != warned && !player_audio_ok()) {
+        warned = PL.cur;
+        ui_toast(T("No hay salida de audio disponible"));
+    }
     APP.arrows_taken = APP.arrows_taken_next;
     APP.arrows_taken_next = false;
     app_shortcuts();

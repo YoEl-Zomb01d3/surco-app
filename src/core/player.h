@@ -35,6 +35,8 @@ void player_shutdown(void);
 void player_update(void);
 void player_play_list(Track **list, int n, int start);
 void player_play_track(Track *t);
+// False when the system has no usable audio output.
+bool player_audio_ok(void);
 void player_toggle(void);
 void player_next(void);
 void player_prev(void);

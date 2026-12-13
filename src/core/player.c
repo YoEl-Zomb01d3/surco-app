@@ -72,8 +72,13 @@ const Lyrics *player_lyrics(int lang) {
     return &PL.lyrics[lang];
 }
 
+bool player_audio_ok(void) { return IsAudioDeviceReady(); }
+
 static bool load(Track *t) {
     unload();
+    // no output device at startup (none plugged in, or the sound server was down):
+    // try again, it may be there now
+    if (!IsAudioDeviceReady()) InitAudioDevice();
     PL.cur = t;
     PL.counted = false;
     memset(PL.bands, 0, sizeof PL.bands);
@@ -84,6 +89,15 @@ static bool load(Track *t) {
     if (!PL.data) return false;
     PL.music = LoadMusicStreamFromMemory(".mp3", PL.data, (int)n);
     if (!IsMusicValid(PL.music)) { free(PL.data); PL.data = NULL; return false; }
+    if (!PL.music.stream.buffer) {
+        // no audio device: the stream has no buffer, and several raylib calls would
+        // touch it. The song stays selected (cover, lyrics, length) but is not loaded.
+        UnloadMusicStream(PL.music);
+        free(PL.data);
+        PL.data = NULL;
+        player_reload_lyrics();
+        return false;
+    }
     PL.music.looping = false;
     PL.loaded = true;
     SetMusicVolume(PL.music, PL.muted ? 0 : PL.volume * PL.volume);
